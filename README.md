@@ -13,7 +13,7 @@ A curated collection of **471 free, open-source softwares** worth keeping on eve
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (54)
 - [💬 Communication & Social](#communication--social) (25)
 - [🔐 Security & Privacy](#security--privacy) (30)
-- [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (20)
+- [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (21)
 - [📱 Devices & Sync](#devices--sync) (16)
 - [🏠 Home & Lifestyle](#home--lifestyle) (17)
 - [🧭 Maps & Smart Home](#maps--smart-home) (8)
@@ -287,6 +287,7 @@ A curated collection of **471 free, open-source softwares** worth keeping on eve
 - [copyparty](https://github.com/9001/copyparty) - Portable file server with accelerated resumable uploads, dedup and WebDAV. (License: MIT)
 - [Pydio Cells](https://github.com/pydio/cells) - An open-core document sharing and sync platform. (License: AGPL-3.0)
 - [Docspell](https://github.com/eikek/docspell) - A document organizer that auto-tags your paper trail. (License: AGPL-3.0)
+- [Papack](https://github.com/SSStingg/Papack) - Free, open-source macOS app that migrates apps with their data to an external drive, plus one-click cleanup, 14 languages. (License: GPL-3.0)
 
 ## 📱 Devices & Sync
 

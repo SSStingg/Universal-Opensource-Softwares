@@ -7,7 +7,7 @@ A curated collection of **471 free, open-source softwares** worth keeping on eve
 ## Contents
 
 - [🎬 Media & Entertainment](#media--entertainment) (41)
-- [🎮 Games & Emulation](#games--emulation) (16)
+- [🎮 Games & Emulation](#games--emulation) (17)
 - [🎨 Creative & Editing](#creative--editing) (28)
 - [🤖 Personal AI](#personal-ai) (26)
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (54)
@@ -86,6 +86,7 @@ A curated collection of **471 free, open-source softwares** worth keeping on eve
 - [Sunshine](https://github.com/LizardByte/Sunshine) - Stream your PC games to other devices. (License: GPL-3.0)
 - [RomM](https://github.com/rommapp/romm) - Self-hosted video game ROM library manager. (License: AGPL-3.0)
 - [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) - An open-source, turn-based strategy game with a high fantasy theme. (License: GPL-2.0)
+- [SWizardNeo](https://github.com/SSStingg/SWizardNeo) - Free, open-source macOS Switch file transfer and game installer (MTP, DBIbackend, FTP, Hekate USB), 14 languages. (License: GPL-3.0)
 
 ## 🎨 Creative & Editing
 
